@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Fundamentals Breakdown</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="mainHeading">
+        <h1>Javascript Breakdown __ Playground</h1>
+        <button onclick="Change()">Click Me!</button>
+    </header>
+
+        <!-- Part 1: Variables and Conditionals-->
+         <section class="part1">
+            <h2>Part 1: Variables and Conditionals</h2>
+            <p><strong>DEFINITIONS</strong></p>
+            <p> Variables are used to store data, and conditionals (if/else) help us make decisions in code.</p>
+            <button onclick="checkAge()">Check Age</button>
+            <p id="ageResult"></p>
+            </section>
+
+            <!-- Functions -->
+            <section class="part2">
+             <p><strong>Definitions</strong></p>
+             <p>Functions are reusable blocks of code that perform a task. They help avoid repetition and make code cleaner.</p>
+             <button onclick="calculateTotal()">Calculate Total</button>
+             <p id="totalResult"></p>
+            </section>
+
+            <!-- Loops -->
+             <section class="part3">
+                <h3>Part3 :Loops</h3>
+            <p><strong>Definitions</strong></p>
+            <p>Loops let us repeat actions without writing code multiple times. Common loops: <code>for</code>, <code>while</code>, <code>forEach</code>.</p>
+            <button onclick="listFruits()">List Fruits</button>
+            <ul id="fruitList"></ul>
+            </section>
+
+            <!-- DOM Manipulation-->
+             <section class="part4">
+                <h3>Part 4: DOM Manipulation</h3>
+                <p><strong>Definitions</strong></p>
+                <p>The Document Object Model (DOM) represents the webpage structure, and JavaScript can use it to read or change elements.</p>
+                <button onclick="changeHeading()">Change Heading</button>
+                <button onclick="addNewItem()">Add New Item</button>
+                <h3 id="mainheading">I will be changed!</h3>
+                <ul id="dynamicList"></ul>
+          
+        </main>
+    </header>
+</html>
